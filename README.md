@@ -1,4 +1,3 @@
-# attendance-calculator-
 # Attendance Calculator
 
 A PHP attendance calculator with safe bunk logic, target planner, and bunk simulator. Vanilla PHP — no Composer, no database, no build step.
