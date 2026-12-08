@@ -26,3 +26,28 @@ A PHP attendance calculator with safe bunk logic, target planner, and bunk simul
 git clone https://github.com/akshatpandey-dev/attendance-calculator.git
 cd attendance-calculator
 php -S localhost:8000
+
+Open http://localhost:8000 in your browser.
+
+No database required. No Composer dependencies.
+
+attendance-calculator/
+├── index.php              # Main entry point
+├── includes/
+│   ├── calculate.php      # Core calculation logic
+│   └── dialogues.php      # Status-based fun messages
+├── assets/
+│   ├── style.css          # All styles
+│   └── script.js          # Frontend logic
+├── README.md
+├── LICENSE
+└── .gitignore
+
+
+## Screenshots
+
+<!-- Add screenshots here after first deploy -->
+
+## License
+
+MIT © Akshat Pandey
