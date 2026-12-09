@@ -52,8 +52,9 @@ attendance-calculator/
 
 ## Screenshots
 
-<!-- Add Screenshots here after first deploy -->
-
+| Light Mode | Dark Mode |
+|---|---|
+| ![Light Mode](screenshots/light.png) | ![Dark Mode](screenshots/dark.png) |
 ## License
 
 MIT © Akshat Pandey
