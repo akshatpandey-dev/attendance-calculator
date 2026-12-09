@@ -29,6 +29,10 @@ php -S localhost:8000
 ```
 Open `http://localhost:8000` in your browser.
 
+## Live Demo
+
+🔗 [akshatpandey.cv/attendance](https://akshatpandey.cv/attendance)
+
 No database required. No Composer dependencies.
 
 ## Project Structure
